@@ -10,7 +10,7 @@
 ### 🌐 Open Source Contributions
 
 - [Noggin-Labs/Noggimigo](https://huggingface.co/Noggin-Labs/Noggimigo) (Hugging Face): Added `ratios_proportions` lesson module (`curriculum.py`) to expand core math tutoring capabilities ([PR #2](https://huggingface.co/Noggin-Labs/Noggimigo/discussions/2) - Merged).
-- [567-labs/instructor](https://github.com/567-labs/instructor): Updated a section title in the README ([PR #2689](https://github.com/567-labs/instructor/pull/2689) - Merged).
+- [567-labs/instructor](https://github.com/567-labs/instructor): Proposed a README section-title fix ([PR #2689](https://github.com/567-labs/instructor/pull/2689) - Closed; maintainers consolidated the docs changes in their own PRs).
 
 ---
 
