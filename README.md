@@ -63,3 +63,5 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaseraaryan5-star&theme=radical&hide_border=true" />
 </p>
+
+- **[EvalGate](https://github.com/kaseraaryan5-star/evalgate)** — Zero-latency deterministic LLM prompt-injection firewall, PII/secret redactor (`sk-*`, emails, Indian phone/PAN), and token-level RAG faithfulness CI gate (FastAPI, Pytest CI, Docker).
