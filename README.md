@@ -7,11 +7,11 @@
 
 ---
 
-### 🚀 Featured Production AI Systems (v2.0.0)
+### 🚀 Featured Production AI Systems (v3.0.0)
 
-- **[Ask the Repo (v2.0.0)](https://github.com/kaseraaryan5-star/ask-the-repo)** ([Live Demo](https://aryan-ask-the-repo.streamlit.app/) | [Write-up](https://aryankasera.hashnode.dev/how-i-built-ask-the-repo-ast-chunking-vs-fixed-size-chunking-for-code-rag)): AST-chunked Python codebase RAG with deterministic citation-span verification, GitHub permalinks, async FastAPI SSE token streaming, Upstash Redis caching, per-IP rate limiting, and Docker CI—lifting top-1 retrieval from **53% to 71%** in directional evals.
-- **[Signal Desk (v2.0.0)](https://github.com/kaseraaryan5-star/promptwaves-2026)** ([Live Demo](https://promptwaves-2026-mmnpxmy64hjmavzwpqlzzs.streamlit.app/)): Guarded multi-agent LangGraph financial research API with prompt-injection screening, deterministic quote verification, volatility-adjusted risk sizing, async FastAPI SSE pipeline streaming, Upstash Redis caching, and Docker CI.
-- **[AI Content Extractor (v2.0.0)](https://github.com/kaseraaryan5-star/ai-content-extractor)** ([Live Demo](https://aryan-yt-analyzer-2026.streamlit.app/)): Multilingual YouTube & multimodal video RAG backend with timestamped Gemini analysis, Qdrant semantic search, async FastAPI SSE token streaming, TTFT latency telemetry, Upstash Redis query invalidation, and Docker CI.
+- **[Ask the Repo (v3.0.0)](https://github.com/kaseraaryan5-star/ask-the-repo)** ([Live Demo](https://aryan-ask-the-repo.streamlit.app/) | [Write-up](https://aryankasera.hashnode.dev/how-i-built-ask-the-repo-ast-chunking-vs-fixed-size-chunking-for-code-rag)): AST-chunked Python codebase RAG with deterministic citation-span verification, GitHub permalinks, async FastAPI SSE token streaming, Upstash Redis caching, per-IP rate limiting, and Docker CI—lifting top-1 retrieval from **53% to 71%** in directional evals.
+- **[Signal Desk (v3.0.0)](https://github.com/kaseraaryan5-star/promptwaves-2026)** ([Live Demo](https://promptwaves-2026-mmnpxmy64hjmavzwpqlzzs.streamlit.app/)): Guarded multi-agent LangGraph financial research API with prompt-injection screening, deterministic quote verification, volatility-adjusted risk sizing, async FastAPI SSE pipeline streaming, Upstash Redis caching, and Docker CI.
+- **[AI Content Extractor (v3.0.0)](https://github.com/kaseraaryan5-star/ai-content-extractor)** ([Live Demo](https://aryan-yt-analyzer-2026.streamlit.app/)): Multilingual YouTube & multimodal video RAG backend with timestamped Gemini analysis, Qdrant semantic search, async FastAPI SSE token streaming, TTFT latency telemetry, Upstash Redis query invalidation, and Docker CI.
 
 ---
 
